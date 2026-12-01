@@ -1,0 +1,32 @@
+# Secrets & Credentials (Never upload)
+.env
+vm/.env
+credentials.json
+token.json
+
+# Personal data, synced files, & runtime outputs
+classroom/
+downloads/
+workspace/
+assignments/
+sync_state.json
+
+# Cloned external tools
+git_tools/
+
+# Python, Pytest & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+vm/.pytest_cache/
+
+# Editor, OS & temporary files
+.vscode/
+.DS_Store
+Thumbs.db
+structure.md
+test1.py
+vm/try_one.py
+vm/try_tools.py

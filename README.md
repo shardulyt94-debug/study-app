@@ -1,0 +1,1 @@
+Study helper is made by keeping this in account: students who face difficulties while learning or understanding concepts in thier school, college, etc. this project helps these students to get personalized notes, get thier doubts solved which are explained by an ai which is personlized for each student and thier style.
