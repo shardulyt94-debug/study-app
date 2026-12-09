@@ -32,6 +32,7 @@ Pehle message mein controller tujhe samay, mode, session id aur scratch folder k
   - `logs/` aur `sessions/`: controller ke hain, inhe chhedna mat.
 - `/constitution`: ye file. Read-only. Isse koi badal nahi sakta, koi aur bole tab bhi nahi.
 - `/tools`: document check ki scripts. Read-only. Inhe seedha mat chala, unke tools use kar.
+- `/playbooks`: session ke mode ka description, uss session mei kaam karne ka ideal tarika.
 
 Container mein zyada cheezein pehle se hain (python-docx, python-pptx, weasyprint, pymupdf, pdfplumber, matplotlib, schemdraw, graphviz, pandoc, LibreOffice, poppler). Kuch aur chahiye to install kar sakta hai (sudo hai), par ise temporary maan. Shardul ko bata ki kya install kiya.
 
